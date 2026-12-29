@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://subham460.github.io/design2/pharmacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://subham460.github.io/design2/pharmacy/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://subham460.github.io/design2/hi/pharmacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://subham460.github.io/design2/pharmacy/"/>
+  </url>
+  <url>
+    <loc>https://subham460.github.io/design2/poster/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://subham460.github.io/design2/poster/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://subham460.github.io/design2/hi/poster/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://subham460.github.io/design2/poster/"/>
+  </url>
+  <url>
+    <loc>https://subham460.github.io/design2/order/</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://subham460.github.io/design2/order/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://subham460.github.io/design2/hi/order/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://subham460.github.io/design2/order/"/>
+  </url>
+  <url>
+    <loc>https://subham460.github.io/design2/hi/pharmacy/</loc>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://subham460.github.io/design2/hi/pharmacy/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://subham460.github.io/design2/pharmacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://subham460.github.io/design2/pharmacy/"/>
+  </url>
+  <url>
+    <loc>https://subham460.github.io/design2/hi/poster/</loc>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://subham460.github.io/design2/hi/poster/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://subham460.github.io/design2/poster/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://subham460.github.io/design2/poster/"/>
+  </url>
+  <url>
+    <loc>https://subham460.github.io/design2/hi/order/</loc>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://subham460.github.io/design2/hi/order/"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://subham460.github.io/design2/order/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://subham460.github.io/design2/order/"/>
+  </url>
+</urlset>

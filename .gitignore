@@ -1,0 +1,24 @@
+# Node / tooling
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Local QA output (screenshots, traces, axe reports)
+qa-output/
+test-results/
+playwright-report/
+*.trace.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local scratch
+_tmp/
