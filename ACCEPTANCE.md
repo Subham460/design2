@@ -208,12 +208,10 @@ Latest local result: `npm run qa` → **1953 passed, 0 failed**;
 `qa-output/screens/` (32 screenshots), `qa-output/order-{en,hi}.pdf`,
 `qa-output/poster-{en,hi}-print.pdf`.
 
-Production re-run after deploy:
-
-```bash
-node tools/verify/qa.mjs --url https://subham460.github.io/design2/
-python3 tools/verify/check_assets.py --url https://subham460.github.io/design2/
-```
+Production run (29 December 2026, against https://subham460.github.io/design2/):
+`node tools/verify/qa.mjs --url https://subham460.github.io/design2/` → **1950 passed, 0 failed**
+(`qa-output/prod/qa-report.json`); `python3 tools/verify/check_assets.py --url
+https://subham460.github.io/design2/` → **152 passed, 0 failed** (includes live asset fetches).
 
 ## Sign-off
 

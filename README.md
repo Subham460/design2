@@ -289,6 +289,9 @@ Latest local run (this build):
 - Build-time assertions: required strings present in both languages, 28 stock rows, 20 price
   rows, exact stock counts, 2 pharmacists, one `<h1>` per page, all local asset references
   exist, no duplicate brands/stock names, no lorem ipsum.
+- Production URL (29 December 2026): `qa.mjs --url https://subham460.github.io/design2/` →
+  **1950 passed, 0 failed**; `check_assets.py --url https://subham460.github.io/design2/` →
+  **152 passed, 0 failed** (live pages, links, fonts, QR, poster PDFs and previews).
 
 See [`ACCEPTANCE.md`](ACCEPTANCE.md) for the full acceptance checklist with evidence and the
 sign-off table (commit/URL filled at release).
