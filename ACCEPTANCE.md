@@ -219,7 +219,7 @@ python3 tools/verify/check_assets.py --url https://subham460.github.io/design2/
 
 | Field | Value |
 |-------|-------|
-| Release / commit | `pending` |
+| Release / commit | `1aaacb6` (main + gh-pages mirror) |
 | Tested URL | https://subham460.github.io/design2/pharmacy/ |
 | Tester / date | design2 build QA — 29 December 2026 |
 | QR decoded string | `https://subham460.github.io/design2/pharmacy/` |
